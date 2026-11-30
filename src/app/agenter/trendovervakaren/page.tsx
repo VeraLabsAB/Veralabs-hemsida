@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: "Trendövervakaren",
   description:
     "AI-trendbevakning för handel. Vera följer sökningar, sociala medier och marknadsplatser och säger till när något växer i din bransch. Innan det toppar.",
@@ -290,9 +291,9 @@ export default function TrendovervakarenPage() {
             </Link>
             <Link
               className="btn btn--secondary"
-              href="/sa-fungerar-vera"
+              href="/agenter/bokforing"
             >
-              Så fungerar Kassio Finance
+              Så fungerar Vera
             </Link>
           </div>
         </div>
@@ -826,7 +827,7 @@ export default function TrendovervakarenPage() {
               Kopplad till bokföringen
             </h3>
             <p className="m-0 text-[16px] leading-[1.55] text-ink font-sans">
-              Med Kassio Finance vägs din verkliga försäljning in, inte bara marknadens.
+              Med Vera Finance vägs din verkliga försäljning in, inte bara marknadens.
             </p>
           </div>
         </div>
@@ -858,7 +859,7 @@ export default function TrendovervakarenPage() {
                     Trendbyrå
                   </th>
                   <th className="p-4 rounded-t-xl rounded-b-none text-left text-[12px] font-bold tracking-[0.12em] uppercase border-b-2 border-b-line bg-contrast text-ink-inverse">
-                    Kassio Finance
+                    Vera Finance
                   </th>
                 </tr>
               </thead>

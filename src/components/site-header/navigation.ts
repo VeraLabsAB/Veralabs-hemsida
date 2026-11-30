@@ -19,6 +19,8 @@ export type NavSection = {
   match: string[];
   /** One group renders as a simple dropdown, two as the wide mega menu. */
   groups: NavGroup[];
+  /** A direct navigation link, without a dropdown. */
+  plain?: boolean;
 };
 
 const ICONS = {
@@ -47,170 +49,35 @@ const ICONS = {
 export const NAV_SECTIONS: NavSection[] = [
   {
     label: "Produkter",
-    href: "/foretag",
-    match: ["/foretag", "/agenter", "/privatpersoner", "/privat", "/kom-igang"],
+    match: ["/agenter"],
     groups: [
       {
-        heading: "Företag",
+        heading: "Vera Finance",
         links: [
           {
             href: "/agenter/bokforing",
-            title: "Kassio Finance",
-            description: "Bokföring, moms, lön och bokslut. Varje vecka.",
+            title: "Vera Finance",
+            description: "Din digitala ekonomikollega",
             icon: ICONS.ledger,
           },
-          {
-            href: "/agenter/trendovervakaren",
-            title: "Trendövervakaren",
-            description: "Ser vad som växer i din bransch.",
-            icon: ICONS.trend,
-          },
-          {
-            href: "/agenter/strategikonsulten",
-            title: "Strategikonsulten",
-            description: "Räknar på dina beslut.",
-            icon: ICONS.target,
-          },
-          {
-            href: "/agenter/leverantorsagenten",
-            title: "Leverantörsagenten",
-            description: "Hittar och jämför leverantörer.",
-            icon: ICONS.box,
-          },
         ],
       },
       {
-        heading: "Privatpersoner",
+        heading: "Kommande produkter",
         links: [
-          {
-            href: "/privatpersoner",
-            title: "Alla tjänster",
-            description: "Kassio Finance för dig som privatperson.",
-            icon: ICONS.grid,
-          },
-          {
-            href: "/privat/kalender",
-            title: "Kalender och vardag",
-            description: "Får veckan att gå ihop.",
-            icon: ICONS.calendar,
-          },
-          {
-            href: "/privat/traning",
-            title: "Tränings- och kostråd",
-            description: "Träning och kost som följer dina mål.",
-            icon: ICONS.heart,
-          },
-          {
-            href: "/privat/ekonomi",
-            title: "Privatekonomi och sparande",
-            description: "Koll på pengarna, varje månad.",
-            icon: ICONS.coin,
-          },
+          ...KOMMANDE_AGENTER.map((agent) => ({
+            href: "/#kommande",
+            title: `${agent.name} · Kommer snart`,
+            description: agent.description,
+            icon: agent.icon,
+          })),
         ],
       },
     ],
   },
-  {
-    label: "Info",
-    match: ["/sa-fungerar-vera", "/vanliga-fragor"],
-    groups: [
-      {
-        heading: "Info",
-        links: [
-          {
-            href: "/sa-fungerar-vera",
-            title: "Så fungerar Kassio Finance",
-            description: "Från första mötet till vardag.",
-            icon: ICONS.page,
-          },
-          {
-            href: "/vanliga-fragor",
-            title: "Vanliga frågor",
-            description: "Raka svar på det folk undrar.",
-            icon: ICONS.question,
-          },
-          { href: "/#sa", title: "Se en demo", description: "Två minuter med Vera.", icon: ICONS.play },
-        ],
-      },
-    ],
-  },
-  {
-    label: "Säkerhet",
-    match: ["/sakerhet"],
-    groups: [
-      {
-        heading: "Säkerhet",
-        links: [
-          {
-            href: "/sakerhet",
-            title: "Du har sista ordet",
-            description: "Inget bokförs utan ditt ok.",
-            icon: ICONS.shield,
-          },
-          {
-            href: "/sakerhet#skydd",
-            title: "Så skyddar vi dig",
-            description: "Spärrar, regler och loggning.",
-            icon: ICONS.lock,
-          },
-          {
-            href: "/sakerhet#data",
-            title: "Dina uppgifter",
-            description: "Dina data är dina. Lagring och GDPR.",
-            icon: ICONS.lockTall,
-          },
-          {
-            href: "/sakerhet#avgransning",
-            title: "Vad Vera är, och inte är",
-            description: "Vad Vera tar ansvar för.",
-            icon: ICONS.info,
-          },
-        ],
-      },
-    ],
-  },
-  {
-    label: "Priser",
-    match: ["/priser"],
-    groups: [
-      {
-        heading: "Priser",
-        links: [
-          { href: "/priser", title: "Våra tjänster", description: "Pris per agent och tjänst.", icon: ICONS.tag },
-          {
-            href: "/priser#sa-gar-det-till",
-            title: "Så går det till",
-            description: "Demo, testmånad, månadspris.",
-            icon: ICONS.page,
-          },
-          {
-            href: "/priser#kalkylator",
-            title: "Räkna på din besparing",
-            description: "Vad administrationen kostar dig i dag.",
-            icon: ICONS.calculator,
-          },
-          {
-            href: "/#kontakt",
-            title: "Köp nu",
-            description: "Ett pris för just ditt företag.",
-            icon: ICONS.mail,
-          },
-        ],
-      },
-    ],
-  },
-  {
-    label: "Om oss",
-    match: ["/om-oss"],
-    groups: [
-      {
-        heading: "Om oss",
-        links: [
-          { href: "/om-oss#ide", title: "Vår idé", description: "Varför vi bygger Vera.", icon: ICONS.info },
-          { href: "/om-oss#grundaren", title: "Grundaren", description: "Kiosken där allt började.", icon: ICONS.people },
-          { href: "/#kontakt", title: "Kontakta oss", description: "Svar inom en arbetsdag.", icon: ICONS.mail },
-        ],
-      },
-    ],
-  },
+  { label: "Säkerhet", href: "/sakerhet", match: ["/sakerhet"], groups: [], plain: true },
+  { label: "Priser", href: "/priser", match: ["/priser"], groups: [], plain: true },
+  { label: "Om oss", href: "/om-oss", match: ["/om-oss"], groups: [], plain: true },
 ];
+import { KOMMANDE_AGENTER } from "@/content/kommande-agenter";
+

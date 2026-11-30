@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Säkerhet",
   description:
-    "Säkerhet hos Kassio Finance: inget bokförs utan ditt godkännande, tekniska spärrar, full loggning och uppgifter som aldrig tränar AI-modeller.",
+    "Säkerhet hos Vera Finance: inget bokförs utan ditt godkännande, tekniska spärrar, full loggning och uppgifter som aldrig tränar AI-modeller.",
 };
 
 export default function SakerhetPage() {
@@ -36,7 +36,7 @@ export default function SakerhetPage() {
           </div>
         </div>
       </div>
-      <div className="bg-surface min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="skydd">
+      <div className="bg-surface min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="kontroll">
         <div className="mx-auto my-0 px-10 py-20 w-full max-w-[1200px] box-border">
           <div className="mb-10 max-w-[720px] reveal">
             <div className="mb-5 px-3.5 py-1.5 rounded-full inline-block bg-chip text-contrast text-[13px] font-semibold tracking-[0.14em] uppercase">
@@ -307,7 +307,20 @@ export default function SakerhetPage() {
         </div>
         </div>
       </div>
-      <div className="min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="avgransning">
+      <div className="bg-surface box-border scroll-mt-20" id="kvalitet">
+        <div className="mx-auto my-0 max-w-[1000px] px-10 py-20 box-border">
+          <div className="mb-8 max-w-[720px] reveal">
+            <div className="mb-5 inline-block rounded-full bg-chip px-3.5 py-1.5 text-[13px] font-semibold tracking-[0.14em] uppercase text-contrast">Kvalitet</div>
+            <h2 className="m-0 font-display text-[clamp(28px,6.5vw,42px)] font-bold uppercase leading-[1.05]">Kvalitetskontroller.</h2>
+          </div>
+          <div className="grid gap-5 md:grid-cols-2 reveal-stagger">
+            <article className="rounded-card border border-line bg-page p-7"><h3 className="m-0 mb-3 font-display text-[22px] font-bold uppercase">Regelboken</h3><p className="m-0 leading-[1.6] text-ink">Varje företag har sin egen regelbok. Det som ingen regel täcker blir en fråga till dig, aldrig en gissning.</p></article>
+            <article className="rounded-card border border-line bg-page p-7"><h3 className="m-0 mb-3 font-display text-[22px] font-bold uppercase">Kontroller och logg</h3><p className="m-0 leading-[1.6] text-ink">Vera visar underlaget, regeln bakom och kontrollerna som körts. Vad som gjordes, när och på vilket underlag syns i loggen.</p></article>
+            <article className="rounded-card border border-line bg-page p-7"><h3 className="m-0 mb-3 font-display text-[22px] font-bold uppercase">Rättelser</h3><p className="m-0 leading-[1.6] text-ink">Inget raderas. Hittas ett fel föreslår Vera en rättelse med förklaring, som du godkänner som vanligt.</p></article>
+          </div>
+        </div>
+      </div>
+      <div className="min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="ansvar">
         <div className="mx-auto my-0 px-10 py-20 gap-12 w-full max-w-[1200px] box-border flex flex-wrap items-start reveal-stagger">
           <div className="flex-[1_1_300px] min-w-0">
             <h2 className="mx-0 mt-0 mb-5 font-display font-bold text-[clamp(28px,6vw,42px)] leading-[1.05] tracking-[0.01em] uppercase wrap-break-word">
@@ -352,7 +365,7 @@ export default function SakerhetPage() {
             <Link className="btn btn--primary" href="/#kontakt">
               Boka en demo
             </Link>
-            <Link className="btn btn--secondary" href="/vanliga-fragor">
+            <Link className="btn btn--secondary" href="/agenter/bokforing#vanliga-fragor">
               Vanliga frågor
             </Link>
           </div>

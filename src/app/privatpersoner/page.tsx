@@ -2,9 +2,10 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: "För privatpersoner",
   description:
-    "Kassio Finance för privatpersoner: en AI som håller ordning på din kalender, din träning och dina pengar. Du godkänner, Vera gör resten.",
+    "Vera Finance för privatpersoner: en AI som håller ordning på din kalender, din träning och dina pengar. Du godkänner, Vera gör resten.",
 };
 
 export default function PrivatpersonerPage() {
@@ -51,7 +52,7 @@ export default function PrivatpersonerPage() {
         <div className="gap-6 grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] reveal-stagger">
           <Link
             className="p-7 gap-3.5 rounded-card bg-page border border-line min-w-0 box-border flex flex-col no-underline text-ink wrap-break-word"
-            href="/privat/kalender"
+            href="/#kommande"
           >
             <div className="rounded-xl w-12 h-12 bg-chip flex items-center justify-center">
               <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
@@ -78,7 +79,7 @@ export default function PrivatpersonerPage() {
           </Link>
           <Link
             className="p-7 gap-3.5 rounded-card bg-page border border-line min-w-0 box-border flex flex-col no-underline text-ink wrap-break-word"
-            href="/privat/traning"
+            href="/#kommande"
           >
             <div className="rounded-xl w-12 h-12 bg-chip flex items-center justify-center">
               <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
@@ -105,7 +106,7 @@ export default function PrivatpersonerPage() {
           </Link>
           <Link
             className="p-7 gap-3.5 rounded-card bg-page border border-line min-w-0 box-border flex flex-col no-underline text-ink wrap-break-word"
-            href="/privat/ekonomi"
+            href="/#kommande"
           >
             <div className="rounded-xl w-12 h-12 bg-chip flex items-center justify-center">
               <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
@@ -145,7 +146,7 @@ export default function PrivatpersonerPage() {
             De vanligaste frågorna har redan svar. Resten svarar vi på inom en arbetsdag.
           </p>
           <div className="gap-3 flex flex-wrap justify-center">
-            <Link className="btn btn--primary" href="/vanliga-fragor#privat">
+            <Link className="btn btn--primary" href="/agenter/bokforing#vanliga-fragor">
               Vanliga frågor
             </Link>
             <Link className="btn btn--secondary" href="/#kontakt">

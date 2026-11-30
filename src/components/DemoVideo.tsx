@@ -77,7 +77,7 @@ export function DemoVideo({ src, poster, captions, className }: Props) {
         muted
         playsInline
         preload="metadata"
-        aria-label="Demofilm: Kassio bokför en hel vecka"
+        aria-label="Demofilm: Vera bokför en hel vecka"
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
         onError={() => setFailed(true)}

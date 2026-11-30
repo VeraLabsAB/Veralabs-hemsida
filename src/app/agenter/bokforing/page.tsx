@@ -2,15 +2,15 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Kassio Finance",
+  title: "Vera Finance",
   description:
-    "Kassio bokför, fakturerar, räknar lön och förbereder moms och bokslut enligt din regelbok. Du godkänner veckans utkast, sedan för Kassio in allt i Fortnox.",
+    "Vera bokför, fakturerar, räknar lön och förbereder moms och bokslut enligt din regelbok. Du godkänner veckans utkast, sedan för Vera in allt i Fortnox.",
 };
 
 export default function BokforingPage() {
   return (
     <>
-      {/* Åtta sektioner enligt docs/kassio-finance-webbtext-2026-10-31.md (2026-10-31). Samma layout som startsidan
+      {/* Åtta sektioner enligt docs/facit-dokumentet (2026-10-31). Samma layout som startsidan
           (2026-10-30): mörkt helskärms-hero bakom header-pillen med exempelkortet till höger, sedan en skärm per
           sektion som växlar mellan sidbakgrund och kortyta utan streck emellan. */}
       {/* 1. Hero */}
@@ -18,17 +18,17 @@ export default function BokforingPage() {
         <div className="mx-auto my-0 px-10 pt-20 pb-24 gap-14 w-full max-w-[1200px] box-border flex flex-wrap items-center">
           <div className="flex-[1_1_440px] min-w-0">
             <div className="mb-6 px-3.5 py-1.5 rounded-full inline-block bg-snow/8 border border-snow/18 text-platinum text-[13px] font-semibold tracking-[0.14em] uppercase">
-              Kassio Finance
+              Vera Finance
             </div>
             <h1 className="mx-0 mt-0 mb-6 font-display font-bold uppercase tracking-[0.01em] text-[clamp(30px,4.4vw,46px)] leading-[1.05] wrap-break-word text-snow">
               Hela ekonomin klar. Varje vecka. Utan dig.
             </h1>
             <p className="mx-0 mt-0 mb-8 text-[18px] leading-[1.65] text-pale-1 font-sans max-w-[520px]">
-              Kassio bokför, fakturerar, räknar lön och förbereder moms och bokslut enligt din regelbok. Du godkänner
-              veckans utkast, sedan för Kassio in allt i Fortnox.
+              Vera bokför, fakturerar, räknar lön och förbereder moms och bokslut enligt din regelbok. Du godkänner
+              veckans utkast, sedan för Vera in allt i Fortnox.
             </p>
             <div className="gap-3 flex flex-wrap">
-              <Link className="btn btn--primary theme-dark" href="/kom-igang">
+              <Link className="btn btn--primary theme-dark" href="/agenter/bokforing#kom-igang">
                 Kom igång
               </Link>
               <Link className="btn btn--secondary theme-dark" href="/#kontakt">
@@ -182,12 +182,12 @@ export default function BokforingPage() {
               efter stängning, av den som redan jobbat hela dagen.
             </p>
             <p className="m-0 text-[18px] leading-[1.6] max-w-[560px] text-ink font-sans">
-              Kassio tar över arbetet. Ansvaret är fortfarande ditt.
+              Vera tar över arbetet. Ansvaret är fortfarande ditt.
             </p>
           </div>
         </div>
       </div>
-      {/* 3. Vad Kassio gör: sex kort, tre i bredd på datorn. */}
+      {/* 3. Vad Vera gör: sex kort, tre i bredd på datorn. */}
       <div
         className="mx-auto my-0 px-10 py-20 max-w-[1200px] box-border min-[900px]:min-h-dvh flex flex-col justify-center scroll-mt-20"
         id="uppgifter"
@@ -312,16 +312,16 @@ export default function BokforingPage() {
             </div>
             <div className="font-display font-bold uppercase tracking-[0.01em] text-[18px] leading-[1.15]">Chatt</div>
             <div className="text-[16px] leading-[1.55] text-ink font-sans">
-              Fråga hur mycket moms du ska betala eller be Kassio göra en faktura, när som helst.
+              Fråga hur mycket moms du ska betala eller be Vera göra en faktura, när som helst.
             </div>
           </div>
         </div>
         <div className="mt-8 reveal">
           <Link
             className="font-bold text-[13px] tracking-[0.12em] uppercase no-underline text-accent"
-            href="/sa-fungerar-vera"
+            href="/agenter/bokforing"
           >
-            Se allt Kassio gör →
+            Se allt Vera gör →
           </Link>
         </div>
       </div>
@@ -358,7 +358,7 @@ export default function BokforingPage() {
               <h3 className="m-0 text-[16px] font-bold tracking-[0.1em] uppercase">Insamling</h3>
               <p className="m-0 text-[16px] leading-[1.55] text-ink font-sans">
                 Kontoutdrag, kvitton, fakturor och Z-rapporter hämtas från bank, kassa och mejl. Saknas något säger
-                Kassio till.
+                Vera till.
               </p>
             </div>
             <div className="p-7 gap-3.5 rounded-card bg-page border border-line box-border min-w-0 flex flex-col">
@@ -404,7 +404,7 @@ export default function BokforingPage() {
               </div>
               <h3 className="m-0 text-[16px] font-bold tracking-[0.1em] uppercase">Godkännande</h3>
               <p className="m-0 text-[16px] leading-[1.55] text-ink font-sans">
-                I slutet av veckan väntar ett komplett utkast. När du godkänt för Kassio in allt i Fortnox.
+                I slutet av veckan väntar ett komplett utkast. När du godkänt för Vera in allt i Fortnox.
               </p>
             </div>
           </div>
@@ -419,7 +419,7 @@ export default function BokforingPage() {
             <div className="p-7 rounded-card bg-page border border-line box-border min-w-0 wrap-break-word">
               <h3 className="mx-0 mt-0 mb-2.5 text-[15px] font-bold tracking-[0.1em] uppercase">Automatiskt läge</h3>
               <p className="m-0 text-[16px] leading-[1.55] text-ink font-sans">
-                Kassio arbetar på egen hand. Du godkänner hela veckan i ett utkast.
+                Vera arbetar på egen hand. Du godkänner hela veckan i ett utkast.
               </p>
             </div>
           </div>
@@ -427,10 +427,10 @@ export default function BokforingPage() {
             Byt läge när du vill. Poster över din beloppsgräns kräver alltid ett eget godkännande.
           </p>
           <div className="mt-10 gap-3 flex flex-wrap">
-            <Link className="btn btn--primary" href="/kom-igang">
+            <Link className="btn btn--primary" href="/agenter/bokforing#kom-igang">
               Kom igång
             </Link>
-            <Link className="btn btn--secondary" href="/kom-igang">
+            <Link className="btn btn--secondary" href="/agenter/bokforing#kom-igang">
               Så kommer du igång →
             </Link>
           </div>
@@ -443,7 +443,7 @@ export default function BokforingPage() {
             Trygghet
           </div>
           <h2 className="mx-0 mt-0 mb-4 font-display font-bold uppercase tracking-[0.01em] text-[clamp(28px,6.5vw,42px)] wrap-break-word leading-[1.05]">
-            Du har kontrollen. Kassio har jobbet.
+            Du har kontrollen. Vera har jobbet.
           </h2>
           <p className="mx-0 mt-0 mb-7 text-[18px] leading-[1.6] max-w-[560px] text-ink font-sans">
             Varje förslag visar underlaget, kontot, regeln bakom och kontrollerna som körts. Besluten och ansvaret är
@@ -474,7 +474,7 @@ export default function BokforingPage() {
                   strokeLinejoin="round"
                 />
               </svg>
-              <span>Kassio flyttar aldrig pengar</span>
+              <span>Vera flyttar aldrig pengar</span>
             </div>
             <div className="px-5 py-4.5 gap-3.5 rounded-[14px] flex items-start bg-surface text-[16px] leading-[1.55] text-ink font-sans">
               <svg className="mt-0.5 flex-none" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
@@ -624,7 +624,7 @@ export default function BokforingPage() {
           </div>
         </div>
       </div>
-      {/* 6. Varför Kassio: jämförelsetabellen. */}
+      {/* 6. Varför Vera: jämförelsetabellen. */}
       <div className="bg-surface min-[900px]:min-h-dvh box-border flex items-center">
         <div className="mx-auto my-0 px-10 py-20 w-full max-w-[1200px] box-border">
           <div className="mb-10 max-w-[720px] reveal">
@@ -635,7 +635,7 @@ export default function BokforingPage() {
               En kollega, inget nytt program.
             </h2>
             <p className="m-0 text-[18px] leading-[1.6] text-ink font-sans">
-              Kassio arbetar i Fortnox, banken och kassan du redan har.
+              Vera arbetar i Fortnox, banken och kassan du redan har.
             </p>
           </div>
           <div className="overflow-x-auto">
@@ -650,7 +650,7 @@ export default function BokforingPage() {
                     Redovisningsbyrå
                   </th>
                   <th className="p-4 rounded-t-xl rounded-b-none text-left text-[12px] font-bold tracking-[0.12em] uppercase border-b-2 border-b-line bg-contrast text-ink-inverse">
-                    Kassio Finance
+                    Vera Finance
                   </th>
                 </tr>
               </thead>
@@ -665,7 +665,7 @@ export default function BokforingPage() {
                   <td data-label="Redovisningsbyrå" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top text-ink font-sans">
                     Du samlar in och skickar.
                   </td>
-                  <td data-label="Kassio Finance" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top bg-chip font-sans font-bold text-contrast">
+                  <td data-label="Vera Finance" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top bg-chip font-sans font-bold text-contrast">
                     Hämtas från bank, kassa och mejl.
                   </td>
                 </tr>
@@ -679,7 +679,7 @@ export default function BokforingPage() {
                   <td data-label="Redovisningsbyrå" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top text-ink font-sans">
                     Hög, men kontrollen kommer i efterhand.
                   </td>
-                  <td data-label="Kassio Finance" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top bg-chip font-sans font-bold text-contrast">
+                  <td data-label="Vera Finance" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top bg-chip font-sans font-bold text-contrast">
                     Varje post kontrolleras innan du ser den.
                   </td>
                 </tr>
@@ -694,7 +694,7 @@ export default function BokforingPage() {
                     {/* BEHÖVS: kontroll mot 3–5 byråers prislistor */}
                     Ofta en tilläggstjänst.
                   </td>
-                  <td data-label="Kassio Finance" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top bg-chip font-sans font-bold text-contrast">
+                  <td data-label="Vera Finance" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top bg-chip font-sans font-bold text-contrast">
                     Ingår.
                   </td>
                 </tr>
@@ -708,8 +708,8 @@ export default function BokforingPage() {
                   <td data-label="Redovisningsbyrå" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top text-ink font-sans">
                     Beror på vem som har ditt bolag.
                   </td>
-                  <td data-label="Kassio Finance" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top bg-chip font-sans font-bold text-contrast">
-                    Kassio har ingen semester. Kunskapen stannar hos dig.
+                  <td data-label="Vera Finance" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top bg-chip font-sans font-bold text-contrast">
+                    Vera har ingen semester. Kunskapen stannar hos dig.
                   </td>
                 </tr>
                 <tr>
@@ -722,7 +722,7 @@ export default function BokforingPage() {
                   <td data-label="Redovisningsbyrå" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top text-ink font-sans">
                     Månadsavgift plus timmar utöver avtalet.
                   </td>
-                  <td data-label="Kassio Finance" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top bg-chip font-sans font-bold text-contrast">
+                  <td data-label="Vera Finance" className="px-4 py-4.5 border-b border-b-line text-[16px] leading-[1.45] align-top bg-chip font-sans font-bold text-contrast">
                     999 kr i månaden.
                   </td>
                 </tr>
@@ -730,7 +730,7 @@ export default function BokforingPage() {
             </table>
           </div>
           <div className="mt-10 gap-3 flex flex-wrap">
-            <Link className="btn btn--primary" href="/kom-igang">
+            <Link className="btn btn--primary" href="/agenter/bokforing#kom-igang">
               Kom igång
             </Link>
             <Link className="btn btn--secondary" href="/priser#kalkylator">
@@ -740,7 +740,7 @@ export default function BokforingPage() {
         </div>
       </div>
       {/* 7. Pris: två prisrutor i lägeskortens stil. */}
-      <div className="mx-auto my-0 px-10 py-20 max-w-[1200px] box-border min-[900px]:min-h-dvh flex flex-col justify-center scroll-mt-20" id="pris">
+      <div className="mx-auto my-0 px-10 py-20 max-w-[1200px] box-border min-[900px]:min-h-dvh flex flex-col justify-center scroll-mt-20" id="kom-igang">
         <div className="mb-10 max-w-[720px] reveal">
           <div className="mb-5 px-3.5 py-1.5 rounded-full inline-block bg-chip text-contrast text-[13px] font-semibold tracking-[0.14em] uppercase">
             Pris
@@ -756,7 +756,7 @@ export default function BokforingPage() {
             <h3 className="mx-0 mt-0 mb-2.5 text-[15px] font-bold tracking-[0.1em] uppercase">Månad</h3>
             <div className="font-display font-bold uppercase tracking-[0.01em] text-[30px]">999 kr/mån</div>
             <div className="mt-6">
-              <Link className="btn btn--primary" href="/kom-igang">
+              <Link className="btn btn--primary" href="/agenter/bokforing#kom-igang">
                 Kom igång
               </Link>
             </div>
@@ -765,7 +765,7 @@ export default function BokforingPage() {
             <h3 className="mx-0 mt-0 mb-2.5 text-[15px] font-bold tracking-[0.1em] uppercase">Kvartal</h3>
             <div className="font-display font-bold uppercase tracking-[0.01em] text-[30px]">2 997 kr/kvartal</div>
             <div className="mt-6">
-              <Link className="btn btn--primary" href="/kom-igang">
+              <Link className="btn btn--primary" href="/agenter/bokforing#kom-igang">
                 Kom igång
               </Link>
             </div>
@@ -809,7 +809,7 @@ export default function BokforingPage() {
                 strokeLinejoin="round"
               />
             </svg>
-            <span>15 % rabatt när du köper fler agenter från Kassio Labs.</span>
+            <span>15 % rabatt när du köper fler agenter från Vera Labs.</span>
           </div>
         </div>
         <p className="mx-0 mt-8 mb-0 text-[16px] leading-[1.55] text-ink font-sans reveal">
@@ -820,11 +820,11 @@ export default function BokforingPage() {
         </p>
       </div>
       {/* 8. Vanliga frågor och slutknapp. */}
-      <div className="bg-surface min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="faq">
+      <div className="bg-surface min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="vanliga-fragor">
         <div className="mx-auto my-0 px-10 py-20 w-full max-w-[900px] box-border">
           <div className="mb-10 max-w-[720px] reveal">
             <h2 className="mx-0 mt-0 mb-4 font-display font-bold uppercase tracking-[0.01em] text-[clamp(28px,6.5vw,42px)] wrap-break-word leading-[1.05]">
-              Frågor om Kassio Finance
+              Frågor om Vera Finance
             </h2>
           </div>
           <div className="border-t border-t-line">
@@ -839,13 +839,13 @@ export default function BokforingPage() {
                 </span>
               </summary>
               <p className="mx-1 mt-0 mb-5.5 text-[16px] leading-[1.55] max-w-[760px] text-ink font-sans">
-                Fortnox. Har du inget bokföringsprogram hjälper Kassio dig att komma igång med Fortnox. Programmet
+                Fortnox. Har du inget bokföringsprogram hjälper Vera dig att komma igång med Fortnox. Programmet
                 betalar du själv.
               </p>
             </details>
             <details className="faq border-b border-b-line">
               <summary className="px-1 py-5.5 gap-4 flex justify-between items-center text-[15px] font-semibold tracking-[0.08em] uppercase">
-                Vad händer med en post Kassio inte känner igen?
+                Vad händer med en post Vera inte känner igen?
                 <span
                   className="faq-plus flex-none text-[24px] leading-none text-accent [transition:transform_.15s]"
                   aria-hidden="true"
@@ -854,13 +854,13 @@ export default function BokforingPage() {
                 </span>
               </summary>
               <p className="mx-1 mt-0 mb-5.5 text-[16px] leading-[1.55] max-w-[760px] text-ink font-sans">
-                Kassio stannar och frågar dig, och frågar sedan om det ska göras likadant varje gång. Svarar du ja blir
+                Vera stannar och frågar dig, och frågar sedan om det ska göras likadant varje gång. Svarar du ja blir
                 det en regel.
               </p>
             </details>
             <details className="faq border-b border-b-line">
               <summary className="px-1 py-5.5 gap-4 flex justify-between items-center text-[15px] font-semibold tracking-[0.08em] uppercase">
-                Kan Kassio betala mina fakturor och löner?
+                Kan Vera betala mina fakturor och löner?
                 <span
                   className="faq-plus flex-none text-[24px] leading-none text-accent [transition:transform_.15s]"
                   aria-hidden="true"
@@ -869,7 +869,7 @@ export default function BokforingPage() {
                 </span>
               </summary>
               <p className="mx-1 mt-0 mb-5.5 text-[16px] leading-[1.55] max-w-[760px] text-ink font-sans">
-                Nej. Kassio förbereder betalningen. Du betalar själv i banken och Kassio bokför.
+                Nej. Vera förbereder betalningen. Du betalar själv i banken och Vera bokför.
               </p>
             </details>
             <details className="faq border-b border-b-line">
@@ -883,7 +883,7 @@ export default function BokforingPage() {
                 </span>
               </summary>
               <p className="mx-1 mt-0 mb-5.5 text-[16px] leading-[1.55] max-w-[760px] text-ink font-sans">
-                Kassio påminner dig i appen, sedan via mejl och sms. Inget förs in i Fortnox utan ditt godkännande, inte
+                Vera påminner dig i appen, sedan via mejl och sms. Inget förs in i Fortnox utan ditt godkännande, inte
                 ens om en deadline passerar.
               </p>
             </details>
@@ -914,13 +914,13 @@ export default function BokforingPage() {
                 </span>
               </summary>
               <p className="mx-1 mt-0 mb-5.5 text-[16px] leading-[1.55] max-w-[760px] text-ink font-sans">
-                Kassio gör det löpande arbetet en byrå gör. En revisor granskar bolaget utifrån och ersätts inte. Har du
+                Vera gör det löpande arbetet en byrå gör. En revisor granskar bolaget utifrån och ersätts inte. Har du
                 revisor får hen ett ordnat underlag.
               </p>
             </details>
             <details className="faq border-b border-b-line">
               <summary className="px-1 py-5.5 gap-4 flex justify-between items-center text-[15px] font-semibold tracking-[0.08em] uppercase">
-                Lämnar Kassio in deklarationerna?
+                Lämnar Vera in deklarationerna?
                 <span
                   className="faq-plus flex-none text-[24px] leading-none text-accent [transition:transform_.15s]"
                   aria-hidden="true"
@@ -929,7 +929,7 @@ export default function BokforingPage() {
                 </span>
               </summary>
               <p className="mx-1 mt-0 mb-5.5 text-[16px] leading-[1.55] max-w-[760px] text-ink font-sans">
-                I dag förbereder Kassio moms, arbetsgivardeklaration och årsredovisning, och du lämnar in. Vi arbetar på
+                I dag förbereder Vera moms, arbetsgivardeklaration och årsredovisning, och du lämnar in. Vi arbetar på
                 att du ska kunna lämna in från appen med BankID.
               </p>
             </details>
@@ -946,14 +946,14 @@ export default function BokforingPage() {
               <p className="mx-1 mt-0 mb-5.5 text-[16px] leading-[1.55] max-w-[760px] text-ink font-sans">
                 {/* BEHÖVS: vad avtalet lovar */}
                 Bokföringen är alltid företagets ansvar enligt lag, och du godkänner innan något förs in. Hittas ett fel
-                föreslår Kassio en rättelse med förklaring.
+                föreslår Vera en rättelse med förklaring.
               </p>
             </details>
           </div>
           <div className="mt-8 reveal">
             <Link
               className="font-bold text-[13px] tracking-[0.12em] uppercase no-underline text-accent"
-              href="/vanliga-fragor"
+              href="/agenter/bokforing#vanliga-fragor"
             >
               Alla frågor →
             </Link>
@@ -966,7 +966,7 @@ export default function BokforingPage() {
               Avslutar du under första månaden får du pengarna tillbaka.
             </p>
             <div className="gap-3 flex justify-center flex-wrap">
-              <Link className="btn btn--primary" href="/kom-igang">
+              <Link className="btn btn--primary" href="/agenter/bokforing#kom-igang">
                 Kom igång
               </Link>
               <Link className="btn btn--secondary" href="/#kontakt">

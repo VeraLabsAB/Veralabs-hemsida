@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: "Strategikonsulten",
   description:
     "En AI-ekonomichef som alltid har tid. Vera analyserar din försäljning, dina kostnader och marginaler och räknar på alternativen inför varje större beslut. Ett pris per månad, ingen timdebitering.",
@@ -235,7 +236,7 @@ export default function StrategikonsultenPage() {
               </div>
               <h3 className="m-0 text-[16px] font-bold tracking-[0.1em] uppercase">Lägesbild</h3>
               <p className="m-0 text-[16px] leading-[1.55] text-ink font-sans">
-                Försäljning, kostnader, marginaler och lager sammanställs. Har du Kassio Finance sker det av sig
+                Försäljning, kostnader, marginaler och lager sammanställs. Har du Vera Finance sker det av sig
                 självt.
               </p>
             </div>
@@ -296,9 +297,9 @@ export default function StrategikonsultenPage() {
             </Link>
             <Link
               className="btn btn--secondary"
-              href="/sa-fungerar-vera"
+              href="/agenter/bokforing"
             >
-              Så fungerar Kassio
+              Så fungerar Vera
             </Link>
           </div>
         </div>
@@ -859,7 +860,7 @@ export default function StrategikonsultenPage() {
                     Konsult
                   </th>
                   <th className="p-4 rounded-t-xl rounded-b-none text-left text-[12px] font-bold tracking-[0.12em] uppercase border-b-2 border-b-line bg-contrast text-ink-inverse">
-                    Kassio Finance
+                    Vera Finance
                   </th>
                 </tr>
               </thead>
@@ -1147,7 +1148,7 @@ export default function StrategikonsultenPage() {
         <div className="border-t border-t-line">
           <details className="faq border-b border-b-line">
             <summary className="px-1 py-5.5 gap-4 flex justify-between items-center text-[15px] font-semibold tracking-[0.08em] uppercase">
-              Behövs Kassio Finance?
+              Behövs Vera Finance?
               <span
                 className="faq-plus flex-none text-[24px] leading-none text-accent [transition:transform_.15s]"
                 aria-hidden="true"

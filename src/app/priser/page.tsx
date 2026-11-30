@@ -60,7 +60,7 @@ export default function PriserPage() {
                   Första agenten
                 </span>
                 <h3 className="m-0 font-display font-bold text-[28px] leading-[1.1] tracking-[0.01em] uppercase wrap-anywhere">
-                  Kassio Finance
+                  Vera Finance
                 </h3>
                 <p className="m-0 text-[16px] leading-[1.55] text-ink font-sans">
                   Hela den löpande ekonomin, varje vecka.
@@ -420,7 +420,7 @@ export default function PriserPage() {
                 </div>
                 <Link
                   className="btn btn--primary mt-auto self-start"
-                  href="/privat/kalender"
+                  href="/#kommande"
                 >
                   Läs mer
                 </Link>
@@ -493,7 +493,7 @@ export default function PriserPage() {
                 </div>
                 <Link
                   className="btn btn--primary mt-auto self-start"
-                  href="/privat/traning"
+                  href="/#kommande"
                 >
                   Läs mer
                 </Link>
@@ -566,7 +566,7 @@ export default function PriserPage() {
                 </div>
                 <Link
                   className="btn btn--primary mt-auto self-start"
-                  href="/privat/ekonomi"
+                  href="/#kommande"
                 >
                   Läs mer
                 </Link>
@@ -614,7 +614,7 @@ export default function PriserPage() {
               <div className="font-display font-bold text-[44px] text-accent leading-none">3</div>
               <h3 className="mx-0 mt-3 mb-2.5 text-[16px] font-semibold tracking-[0.1em] uppercase">Månadspris</h3>
               <p className="mx-0 mt-0 mb-2.5 text-[16px] leading-[1.55] text-ink font-sans">
-                Ett fast pris per agent och månad, för Kassio Finance 999 kr. Väljer du två eller fler agenter blir
+                Ett fast pris per agent och månad, för Vera Finance 999 kr. Väljer du två eller fler agenter blir
                 totalpriset 15 % billigare. Support och uppdateringar ingår, alltid. Därefter 30 dagars uppsägning.
               </p>
               <p className="mx-0 mt-0 mb-2.5 text-[16px] leading-[1.55] text-ink font-sans">
@@ -706,7 +706,7 @@ export default function PriserPage() {
           <div className="mt-6">
             <Link
               className="gap-2 inline-flex items-center font-bold text-[13px] tracking-[0.12em] uppercase no-underline text-accent"
-              href="/vanliga-fragor"
+              href="/agenter/bokforing#vanliga-fragor"
             >
               Fler frågor och svar →
             </Link>
@@ -727,7 +727,7 @@ export default function PriserPage() {
               <Link className="btn btn--primary" href="/#kontakt">
                 Boka en demo
               </Link>
-              <Link className="btn btn--secondary" href="/vanliga-fragor">
+              <Link className="btn btn--secondary" href="/agenter/bokforing#vanliga-fragor">
                 Vanliga frågor
               </Link>
             </div>

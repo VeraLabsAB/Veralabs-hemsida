@@ -68,7 +68,7 @@ function DropdownLink({ link }: { link: NavLink }) {
 
 export function Logo() {
   return (
-    <Link href="/" className="flex items-center gap-2.5 text-ink no-underline" aria-label="Kassio Labs, till startsidan">
+    <Link href="/" className="flex items-center gap-2.5 text-ink no-underline" aria-label="Vera Labs, till startsidan">
       <svg className="flex-none" width="34" height="34" viewBox="0 0 452 452" aria-hidden="true">
         <rect width="452" height="452" rx="100" fill="var(--logo-sq)" />
         <path d="M78 105H155L226 266L190 345Z" fill="var(--c-snow)" />
@@ -230,11 +230,6 @@ export function SiteHeader() {
   const [openSection, setOpenSection] = useState<string | null>(null);
 
   // After navigating: close any pinned dropdown and drop focus so nothing stays highlighted.
-  useEffect(() => {
-    setOpenSection(null);
-    if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
-  }, [pathname]);
-
   // The pill follows the scroll: it moves up exactly as many pixels as the page scrolls down, until it
   // is out of view, and comes back the same way when scrolling up. No animation, so it tracks the
   // scroll speed. Stays put while a menu is open or at the very top. (Hugos beslut 2026-10-30.)
@@ -299,19 +294,23 @@ export function SiteHeader() {
         aria-label="Huvudmeny"
       >
         {/* Ljus/mörk-switchen (ThemeToggle) är borttagen: sajten är bara mörk sedan 2026-10-30. */}
-        {NAV_SECTIONS.map((section, index) => (
-          <NavDropdown
-            key={section.label}
-            section={section}
-            index={index}
-            active={isActive(section, pathname)}
-            open={openSection === section.label}
-            mobile={mobile}
-            onOpenChange={(next) =>
-              setOpenSection((prev) => (next ? section.label : prev === section.label ? null : prev))
-            }
-          />
-        ))}
+        {NAV_SECTIONS.map((section, index) =>
+          section.plain && section.href ? (
+            <Link key={section.label} className={isActive(section, pathname) ? "nav-trigger active no-underline" : "nav-trigger no-underline"} href={section.href}>
+              {section.label}
+            </Link>
+          ) : (
+            <NavDropdown
+              key={section.label}
+              section={section}
+              index={index}
+              active={isActive(section, pathname)}
+              open={openSection === section.label}
+              mobile={mobile}
+              onOpenChange={(next) => setOpenSection((prev) => (next ? section.label : prev === section.label ? null : prev))}
+            />
+          ),
+        )}
         {/* On mobile the button lives inside the menu panel; on desktop the copy below the nav is used. */}
         <Link href="/#kontakt" className="btn btn--primary btn--sm btn--flat nav-cta-mobile">
           Boka en demo

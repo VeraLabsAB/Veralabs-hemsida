@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Om oss",
   description:
-    "Kassio Labs AB är ett AI-bolag från Stockholm som bygger Kassio Finance. Idén föddes i en tunnelbanekiosk, en natt när ett bokslut tog sexton timmar.",
+    "Vera Labs AB är ett AI-bolag från Stockholm som bygger Vera Finance. Idén föddes i en tunnelbanekiosk, en natt när ett bokslut tog sexton timmar.",
 };
 
 export default function OmOssPage() {
@@ -22,7 +22,7 @@ export default function OmOssPage() {
               Pappers&shy;arbetet ska aldrig få stoppa ett bra företag.
             </h1>
             <p className="mx-0 mt-0 mb-8 text-[18px] leading-[1.65] text-pale-1 font-sans max-w-[560px]">
-              Kassio Labs AB är ett AI-bolag från Stockholm. Vi bygger Kassio Finance: agenter som tar hand om allt det
+              Vera Labs AB är ett AI-bolag från Stockholm. Vi bygger Vera Finance: agenter som tar hand om allt det
               administrativa, så att den som driver företaget kan göra just det.
             </p>
             <div className="gap-3 flex flex-wrap">
@@ -244,7 +244,7 @@ export default function OmOssPage() {
         </div>
         <div className="gap-5.5 flex flex-col max-w-[760px] reveal-stagger">
           <p className="m-0 text-[18px] leading-[1.65] text-ink font-sans">
-            Efter [X] månaders utveckling lanserar vi Vera med den första agenten, Kassio Finance. Fler agenter är
+            Efter [X] månaders utveckling lanserar vi Vera med den första agenten, Vera Finance. Fler agenter är
             på väg.
           </p>
           <p className="m-0 text-[18px] leading-[1.65] text-ink font-sans">
@@ -259,7 +259,7 @@ export default function OmOssPage() {
           <div className="rounded-full w-14 h-14 bg-chip flex-none" />
           <div>
             <div className="text-[15px] font-bold tracking-[0.1em] uppercase">Hugo Lindholmer</div>
-            <div className="mt-0.5 text-[14px] text-ink-soft tracking-[0.06em] uppercase">Medgrundare, Kassio Labs AB</div>
+            <div className="mt-0.5 text-[14px] text-ink-soft tracking-[0.06em] uppercase">Medgrundare, Vera Labs AB</div>
             <div className="mt-1.5 text-[14px] text-ink-soft font-sans">Tillsammans med Casper Engström, medgrundare.</div>
           </div>
         </div>
@@ -280,7 +280,7 @@ export default function OmOssPage() {
               Boka en demo
             </Link>
             <Link className="btn btn--secondary" href="/agenter/bokforing">
-              Läs om Kassio Finance
+              Läs om Vera Finance
             </Link>
           </div>
         </div>

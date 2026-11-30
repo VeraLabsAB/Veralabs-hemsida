@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Säkerhet",
   description:
-    "Säkerhet hos Kassio Finance: inget bokförs utan ditt godkännande, tekniska spärrar, full loggning och uppgifter som aldrig tränar AI-modeller.",
+    "Säkerhet hos Vera Finance: inget bokförs utan ditt godkännande, tekniska spärrar, full loggning och uppgifter som aldrig tränar AI-modeller.",
 };
 
 export default function SakerhetPage() {
@@ -36,7 +36,7 @@ export default function SakerhetPage() {
           </div>
         </div>
       </div>
-      <div className="bg-surface min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="skydd">
+      <div className="bg-surface min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="kontroll">
         <div className="mx-auto my-0 px-10 py-20 w-full max-w-[1200px] box-border">
           <div className="mb-10 max-w-[720px] reveal">
             <div className="mb-5 px-3.5 py-1.5 rounded-full inline-block bg-chip text-contrast text-[13px] font-semibold tracking-[0.14em] uppercase">
@@ -307,7 +307,7 @@ export default function SakerhetPage() {
         </div>
         </div>
       </div>
-      <div className="min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="avgransning">
+      <div className="min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="ansvar">
         <div className="mx-auto my-0 px-10 py-20 gap-12 w-full max-w-[1200px] box-border flex flex-wrap items-start reveal-stagger">
           <div className="flex-[1_1_300px] min-w-0">
             <h2 className="mx-0 mt-0 mb-5 font-display font-bold text-[clamp(28px,6vw,42px)] leading-[1.05] tracking-[0.01em] uppercase wrap-break-word">
@@ -352,7 +352,7 @@ export default function SakerhetPage() {
             <Link className="btn btn--primary" href="/#kontakt">
               Boka en demo
             </Link>
-            <Link className="btn btn--secondary" href="/vanliga-fragor">
+            <Link className="btn btn--secondary" href="/agenter/bokforing#vanliga-fragor">
               Vanliga frågor
             </Link>
           </div>

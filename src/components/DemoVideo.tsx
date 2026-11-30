@@ -77,7 +77,7 @@ export function DemoVideo({ src, poster, captions, className }: Props) {
         muted
         playsInline
         preload="metadata"
-        aria-label="Demofilm: Kassio bokför en hel vecka"
+        aria-label="Demofilm: Vera bokför en hel vecka"
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
         onError={() => setFailed(true)}
@@ -93,7 +93,7 @@ export function DemoVideo({ src, poster, captions, className }: Props) {
           </div>
           <div className="text-[13px] font-bold tracking-[0.14em] uppercase">Demofilm</div>
           <div className="text-[15px] leading-[1.5] text-ink-inverse-soft max-w-[360px]">
-            Filmen är på väg. Vill ni inte vänta? Boka ett möte, så visar vi live.
+            Filmen är på väg. Vill du inte vänta? Boka ett möte, så visar vi live.
           </div>
         </div>
       ) : (

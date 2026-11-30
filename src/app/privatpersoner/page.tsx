@@ -146,7 +146,7 @@ export default function PrivatpersonerPage() {
             De vanligaste frågorna har redan svar. Resten svarar vi på inom en arbetsdag.
           </p>
           <div className="gap-3 flex flex-wrap justify-center">
-            <Link className="btn btn--primary" href="/agenter/bokforing#vanliga-fragor">
+            <Link className="btn btn--primary" href="/agenter/bokforing#faq">
               Vanliga frågor
             </Link>
             <Link className="btn btn--secondary" href="/#kontakt">

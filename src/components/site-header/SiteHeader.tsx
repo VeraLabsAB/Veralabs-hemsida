@@ -230,6 +230,13 @@ export function SiteHeader() {
   const [openSection, setOpenSection] = useState<string | null>(null);
 
   // After navigating: close any pinned dropdown and drop focus so nothing stays highlighted.
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      setOpenSection(null);
+      if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [pathname]);
   // The pill follows the scroll: it moves up exactly as many pixels as the page scrolls down, until it
   // is out of view, and comes back the same way when scrolling up. No animation, so it tracks the
   // scroll speed. Stays put while a menu is open or at the very top. (Hugos beslut 2026-10-30.)

@@ -1,7 +1,7 @@
 # Sidkarta – förenklad webbplats
 
-Den här kartan samlar varje kundfråga på en huvudsida. Innehåll flyttas från
-gamla undersidor i nästa steg; dubbletter tas bort när flytten är klar.
+Den här kartan samlar varje kundfråga på en huvudsida. Innehållet från de
+tidigare undersidorna är flyttat och dubbletter är borttagna.
 
 ## Startsida (`/`)
 
@@ -30,8 +30,7 @@ som dubbletter och länkar i stället till respektive huvudsida.
    Fortnox (befintlig produkt- och säkerhetstext).
 5. Fortnox vid lansering (befintlig produkttext).
 6. Kom igång (`#kom-igang`, flyttat från `kom-igang`).
-7. Vanliga produktfrågor (`#vanliga-fragor`, flyttat från
-   `vanliga-fragor`).
+7. Vanliga produktfrågor (`#vanliga-fragor`, flyttat från `vanliga-fragor`).
 8. Kort pris med länk till Priser (befintlig produktsida).
 
 ## Säkerhet (`/sakerhet`)
@@ -50,8 +49,7 @@ som dubbletter och länkar i stället till respektive huvudsida.
 3. Prisfrågor (från `vanliga-fragor` och befintlig frågedel).
 4. Besparingskalkylator längst ned (befintlig prissida).
 
-Priser för andra agenter, privatpersoner och mängdrabatt tas bort som
-inaktuella dubbletter.
+Priser för andra agenter, privatpersoner och mängdrabatt är borttagna.
 
 ## Om oss (`/om-oss`)
 

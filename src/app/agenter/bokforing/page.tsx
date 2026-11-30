@@ -28,7 +28,7 @@ export default function BokforingPage() {
               veckans utkast, sedan för Vera in allt i Fortnox.
             </p>
             <div className="gap-3 flex flex-wrap">
-              <Link className="btn btn--primary theme-dark" href="/agenter/bokforing#kom-igang">
+              <Link className="btn btn--primary theme-dark" href="#kom-igang">
                 Kom igång
               </Link>
               <Link className="btn btn--secondary theme-dark" href="/#kontakt">
@@ -316,14 +316,6 @@ export default function BokforingPage() {
             </div>
           </div>
         </div>
-        <div className="mt-8 reveal">
-          <Link
-            className="font-bold text-[13px] tracking-[0.12em] uppercase no-underline text-accent"
-            href="/agenter/bokforing"
-          >
-            Se allt Vera gör →
-          </Link>
-        </div>
       </div>
       {/* 4. Så fungerar det: tre steg, sedan de två lägena. */}
       <div className="bg-surface min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="hur">
@@ -427,10 +419,10 @@ export default function BokforingPage() {
             Byt läge när du vill. Poster över din beloppsgräns kräver alltid ett eget godkännande.
           </p>
           <div className="mt-10 gap-3 flex flex-wrap">
-            <Link className="btn btn--primary" href="/agenter/bokforing#kom-igang">
+            <Link className="btn btn--primary" href="#kom-igang">
               Kom igång
             </Link>
-            <Link className="btn btn--secondary" href="/agenter/bokforing#kom-igang">
+            <Link className="btn btn--secondary" href="#kom-igang">
               Så kommer du igång →
             </Link>
           </div>
@@ -730,7 +722,7 @@ export default function BokforingPage() {
             </table>
           </div>
           <div className="mt-10 gap-3 flex flex-wrap">
-            <Link className="btn btn--primary" href="/agenter/bokforing#kom-igang">
+            <Link className="btn btn--primary" href="#kom-igang">
               Kom igång
             </Link>
             <Link className="btn btn--secondary" href="/priser#kalkylator">
@@ -739,8 +731,14 @@ export default function BokforingPage() {
           </div>
         </div>
       </div>
-      {/* 7. Pris: två prisrutor i lägeskortens stil. */}
-      <div className="mx-auto my-0 px-10 py-20 max-w-[1200px] box-border min-[900px]:min-h-dvh flex flex-col justify-center scroll-mt-20" id="kom-igang">
+      <div className="bg-surface box-border scroll-mt-20" id="kom-igang">
+        <div className="mx-auto my-0 max-w-[1200px] px-10 py-20 box-border">
+          <div className="mb-8 max-w-[720px] reveal"><div className="mb-5 inline-block rounded-full bg-chip px-3.5 py-1.5 text-[13px] font-semibold tracking-[0.14em] uppercase text-contrast">Kom igång</div><h2 className="m-0 font-display text-[clamp(28px,6.5vw,42px)] font-bold uppercase leading-[1.05]">Från första samtalet till första godkända veckan.</h2></div>
+          <div className="grid gap-5 md:grid-cols-2 reveal-stagger"><article className="rounded-card border border-line bg-page p-7"><h3 className="m-0 mb-3 font-display text-[22px] font-bold uppercase">Kartläggning</h3><p className="m-0 leading-[1.6] text-ink">Du svarar på frågor om företaget och rutinerna. Kontoval, leverantörer, momssatser och beloppsgränser skrivs in i regelboken.</p></article><article className="rounded-card border border-line bg-page p-7"><h3 className="m-0 mb-3 font-display text-[22px] font-bold uppercase">Anslutning</h3><p className="m-0 leading-[1.6] text-ink">Du kopplar Fortnox, banken och mejlen. Du väljer vad som delas och varje steg loggas från första dagen.</p></article><article className="rounded-card border border-line bg-page p-7"><h3 className="m-0 mb-3 font-display text-[22px] font-bold uppercase">En vanlig vecka med Vera</h3><p className="m-0 leading-[1.6] text-ink">Vera förbereder rutinuppgifter och frågar när något behöver ditt beslut. Du granskar utkastet innan något skrivs till Fortnox.</p></article><article className="rounded-card border border-line bg-page p-7"><h3 className="m-0 mb-3 font-display text-[22px] font-bold uppercase">Regelboken</h3><p className="m-0 leading-[1.6] text-ink">Varje rättelse du gör blir en regel när du säger ja. Regelboken är din och används för att göra nästa vecka tydligare.</p></article></div>
+        </div>
+      </div>
+      {/* Pris */}
+      <div className="mx-auto my-0 px-10 py-20 max-w-[1200px] box-border min-[900px]:min-h-dvh flex flex-col justify-center scroll-mt-20" id="pris">
         <div className="mb-10 max-w-[720px] reveal">
           <div className="mb-5 px-3.5 py-1.5 rounded-full inline-block bg-chip text-contrast text-[13px] font-semibold tracking-[0.14em] uppercase">
             Pris
@@ -756,7 +754,7 @@ export default function BokforingPage() {
             <h3 className="mx-0 mt-0 mb-2.5 text-[15px] font-bold tracking-[0.1em] uppercase">Månad</h3>
             <div className="font-display font-bold uppercase tracking-[0.01em] text-[30px]">999 kr/mån</div>
             <div className="mt-6">
-              <Link className="btn btn--primary" href="/agenter/bokforing#kom-igang">
+              <Link className="btn btn--primary" href="#kom-igang">
                 Kom igång
               </Link>
             </div>
@@ -765,7 +763,7 @@ export default function BokforingPage() {
             <h3 className="mx-0 mt-0 mb-2.5 text-[15px] font-bold tracking-[0.1em] uppercase">Kvartal</h3>
             <div className="font-display font-bold uppercase tracking-[0.01em] text-[30px]">2 997 kr/kvartal</div>
             <div className="mt-6">
-              <Link className="btn btn--primary" href="/agenter/bokforing#kom-igang">
+              <Link className="btn btn--primary" href="#kom-igang">
                 Kom igång
               </Link>
             </div>
@@ -797,19 +795,6 @@ export default function BokforingPage() {
               />
             </svg>
             <span>Fortnox betalar du direkt till Fortnox.</span>
-          </div>
-          <div className="gap-2.5 flex items-start text-[16px] leading-[1.5] text-ink font-sans">
-            <svg className="mt-0.5 flex-none" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M5 12.5l4.5 4.5L19 7.5"
-                fill="none"
-                stroke="var(--accent)"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-            <span>15 % rabatt när du köper fler agenter från Vera Labs.</span>
           </div>
         </div>
         <p className="mx-0 mt-8 mb-0 text-[16px] leading-[1.55] text-ink font-sans reveal">
@@ -950,14 +935,6 @@ export default function BokforingPage() {
               </p>
             </details>
           </div>
-          <div className="mt-8 reveal">
-            <Link
-              className="font-bold text-[13px] tracking-[0.12em] uppercase no-underline text-accent"
-              href="/agenter/bokforing#vanliga-fragor"
-            >
-              Alla frågor →
-            </Link>
-          </div>
           <div className="mt-20 flex flex-col items-center text-center reveal">
             <h2 className="mx-0 mt-0 mb-4 font-display font-bold uppercase tracking-[0.01em] text-[clamp(28px,6.5vw,42px)] wrap-break-word leading-[1.05]">
               Starta i dag. Ångra dig inom en månad.
@@ -966,7 +943,7 @@ export default function BokforingPage() {
               Avslutar du under första månaden får du pengarna tillbaka.
             </p>
             <div className="gap-3 flex justify-center flex-wrap">
-              <Link className="btn btn--primary" href="/agenter/bokforing#kom-igang">
+              <Link className="btn btn--primary" href="#kom-igang">
                 Kom igång
               </Link>
               <Link className="btn btn--secondary" href="/#kontakt">

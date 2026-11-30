@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
       { source: "/sa-fungerar-vera", destination: "/agenter/bokforing", permanent: false },
       { source: "/vanliga-fragor", destination: "/agenter/bokforing#vanliga-fragor", permanent: false },
       { source: "/kom-igang", destination: "/agenter/bokforing#kom-igang", permanent: false },
-      { source: "/foretag", destination: "/#agenter", permanent: false },
+      { source: "/foretag", destination: "/#kommande", permanent: false },
       { source: "/glas-test", destination: "/", permanent: false },
     ];
   },

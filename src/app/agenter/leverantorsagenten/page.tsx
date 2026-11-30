@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: "Leverantörsagenten",
   description:
     "Hitta rätt leverantör på timmar i stället för veckor. Vera söker grossister och tillverkare, jämför villkoren sida vid sida och förbereder förfrågan. Du tar kontakten.",
@@ -295,9 +296,9 @@ export default function LeverantorsagentenPage() {
             </Link>
             <Link
               className="btn btn--secondary"
-              href="/sa-fungerar-vera"
+              href="/agenter/bokforing"
             >
-              Så fungerar Kassio
+              Så fungerar Vera
             </Link>
           </div>
         </div>
@@ -859,7 +860,7 @@ export default function LeverantorsagentenPage() {
                     Inköpskonsult
                   </th>
                   <th className="p-4 rounded-t-xl rounded-b-none text-left text-[12px] font-bold tracking-[0.12em] uppercase border-b-2 border-b-line bg-contrast text-ink-inverse">
-                    Kassio Finance
+                    Vera Finance
                   </th>
                 </tr>
               </thead>

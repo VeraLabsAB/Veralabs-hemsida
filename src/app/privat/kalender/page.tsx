@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: "Kalender och vardag",
   description:
     "Vera samlar dina kalendrar, löser krockarna innan de uppstår och ser till att det som är viktigt för dig inte stryks först. Du godkänner varje ändring.",
@@ -290,9 +291,9 @@ export default function KalenderPage() {
             </Link>
             <Link
               className="btn btn--secondary"
-              href="/sa-fungerar-vera"
+              href="/agenter/bokforing"
             >
-              Så fungerar Kassio
+              Så fungerar Vera
             </Link>
           </div>
         </div>
@@ -850,7 +851,7 @@ export default function KalenderPage() {
                     Kalenderapp
                   </th>
                   <th className="p-4 rounded-t-xl rounded-b-none text-left text-[12px] font-bold tracking-[0.12em] uppercase border-b-2 border-b-line bg-contrast text-ink-inverse">
-                    Kassio Finance
+                    Vera Finance
                   </th>
                 </tr>
               </thead>

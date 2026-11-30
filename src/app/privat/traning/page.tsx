@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: "Tränings- och kostråd",
   description:
     "Vera bygger en plan efter ditt mål, din nivå och den tid du faktiskt har. När du blir starkare blir planen tyngre. När livet kommer emellan planeras veckan om.",
@@ -288,9 +289,9 @@ export default function TraningPage() {
             </Link>
             <Link
               className="btn btn--secondary"
-              href="/sa-fungerar-vera"
+              href="/agenter/bokforing"
             >
-              Så fungerar Kassio
+              Så fungerar Vera
             </Link>
           </div>
         </div>
@@ -843,7 +844,7 @@ export default function TraningPage() {
                     Personlig tränare
                   </th>
                   <th className="p-4 rounded-t-xl rounded-b-none text-left text-[12px] font-bold tracking-[0.12em] uppercase border-b-2 border-b-line bg-contrast text-ink-inverse">
-                    Kassio Finance
+                    Vera Finance
                   </th>
                 </tr>
               </thead>

@@ -3,20 +3,12 @@ import { Logo } from "@/components/site-header/SiteHeader";
 
 const COLUMNS = [
   {
-    heading: "Produkter",
+    heading: "Vera Labs",
     links: [
-      { href: "/#agenter", label: "Alla agenter" },
-      { href: "/agenter/bokforing", label: "Kassio Finance" },
-      { href: "/privatpersoner", label: "För privatpersoner" },
-      { href: "/priser", label: "Priser" },
-    ],
-  },
-  {
-    heading: "Kassio Finance",
-    links: [
-      { href: "/sa-fungerar-vera", label: "Så fungerar Kassio" },
-      { href: "/vanliga-fragor", label: "Vanliga frågor" },
+      { href: "/", label: "Startsida" },
+      { href: "/agenter/bokforing", label: "Vera Finance" },
       { href: "/sakerhet", label: "Säkerhet" },
+      { href: "/priser", label: "Priser" },
       { href: "/om-oss", label: "Om oss" },
       { href: "/#kontakt", label: "Kontakt" },
     ],
@@ -44,7 +36,7 @@ export function SiteFooter() {
           <div className="min-w-0 flex-[2_1_260px]">
             <Logo />
             <p className="mx-0 mt-4 mb-0 max-w-[320px] text-[14px] leading-[1.6] text-ink-soft">
-              AI-agenter som sköter administrationen, så att du kan driva företaget.
+            Digitala kollegor som tar hand om företagets administration.
             </p>
             <p className="mx-0 mt-4 mb-0 text-[14px] leading-[1.7] text-ink-soft">
               <a href="mailto:hej@veralabs.se" className="font-semibold text-contrast">
@@ -77,12 +69,12 @@ export function SiteFooter() {
         </div>
         <div className="mt-10 flex flex-wrap justify-between gap-x-6 gap-y-2 border-t border-t-line pt-5 text-[13px] leading-[1.5] text-ink-muted">
           <span>
-            © 2026 Kassio Labs AB · Org.nr [XXXXXX-XXXX] ·{" "}
+            © 2026 Vera Labs AB · Org.nr [XXXXXX-XXXX] ·{" "}
             <a href="https://veralabs.se" className="text-ink-muted">
               veralabs.se
             </a>
           </span>
-          <span>Kassio Finance är ett varumärke från Kassio Labs AB, Stockholm. Företag och siffror i exemplen är påhittade.</span>
+          <span>Vera Finance är en produkt från Vera Labs AB. Företag och siffror i exemplen är påhittade.</span>
         </div>
       </div>
     </footer>

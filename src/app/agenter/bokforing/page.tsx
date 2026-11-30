@@ -445,7 +445,7 @@ export default function BokforingPage() {
           </div>
         </div>
       </div>
-      {/* Kom igång: stegsektionen från /kom-igang, flyttad hit 2026-11-30 när undersidan togs bort. */}
+      {/* Kom igång: stegsektionen från sidan Kom igång, flyttad hit 2026-11-30 när undersidan togs bort. */}
       <div className="bg-surface min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="kom-igang">
         <div className="mx-auto my-0 px-10 py-20 w-full max-w-[1200px] box-border">
         <div className="mb-6 max-w-[720px] reveal">
@@ -1129,7 +1129,7 @@ export default function BokforingPage() {
                 föreslår Vera en rättelse med förklaring.
               </p>
             </details>
-            {/* Produktfrågorna från /vanliga-fragor (Uppstart, Program och underlag), flyttade hit 2026-11-30. */}
+            {/* Produktfrågorna från sidan Vanliga frågor (Uppstart, Program och underlag), flyttade hit 2026-11-30. */}
             <details className="faq border-b border-b-line">
               <summary className="px-1 py-5.5 gap-4 flex justify-between items-center text-[15px] font-semibold tracking-[0.08em] uppercase">
                 Hur kommer jag igång?

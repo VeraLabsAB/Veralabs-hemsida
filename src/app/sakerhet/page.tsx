@@ -340,7 +340,7 @@ export default function SakerhetPage() {
         </div>
       </div>
       {/* Vanliga frågor om data och ansvar (2026-11-30): markupen från Vera Finances frågesektion, frågorna
-          från /vanliga-fragor (Data och säkerhet, Ansvar). Länken "Vanliga frågor" pekar hit. */}
+          från sidan Vanliga frågor (Data och säkerhet, Ansvar). Länken "Vanliga frågor" pekar hit. */}
       <div className="bg-surface min-[900px]:min-h-dvh box-border flex items-center scroll-mt-20" id="faq">
         <div className="mx-auto my-0 px-10 py-20 w-full max-w-[900px] box-border">
           <div className="mb-10 max-w-[720px] reveal">

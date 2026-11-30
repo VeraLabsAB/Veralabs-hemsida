@@ -247,7 +247,7 @@ export default function PriserPage() {
               Nej. Varje agent har ett fast pris per månad. Det ändras inte för att du får fler transaktioner.
             </p>
           </div>
-          {/* Prisfrågorna från /vanliga-fragor (avsnittet Pris), flyttade hit 2026-11-30. */}
+          {/* Prisfrågorna från sidan Vanliga frågor (avsnittet Pris), flyttade hit 2026-11-30. */}
           <div className="p-6 rounded-card bg-surface box-border">
             <h3 className="mx-0 mt-0 mb-2 text-[15px] font-bold tracking-[0.1em] uppercase">
               Vad kostar det?
